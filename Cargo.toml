@@ -1,0 +1,9 @@
+[package]
+name = "rust-afxdp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+etherparse = "0.19"
+xsk-rs = "0.8"
